@@ -54,25 +54,25 @@ enum class CharacterTypes {
  */
 
 val frontEndTeamLead = Employee (
-    name = "Serega",
+    name = "Arcadiy",
     isEmployed = true,
     dateOfBirth = "2000-01-01",
     position = CharacterTypes.TEAM_LEAD,
     subordinates = listOf(
         Employee(
-            name = "Gena",
+            name = "Vaselina",
             isEmployed = true,
             dateOfBirth = "2005-01-01",
             position = CharacterTypes.UX_UI
         ),
         Employee(
-            name = "Yura",
+            name = "Dima",
             isEmployed = true,
             dateOfBirth = "2005-02-01",
             position = CharacterTypes.FRONTEND_DEV
         ),
         Employee(
-            name = "Oleg",
+            name = "Kirill",
             isEmployed = true,
             dateOfBirth = "2005-03-01",
             position = CharacterTypes.QA
@@ -80,25 +80,25 @@ val frontEndTeamLead = Employee (
     )
 )
 val backEndTeamLead = Employee (
-    name = "Tema",
+    name = "Andrey",
     isEmployed = true,
     dateOfBirth = "2000-02-01",
     position = CharacterTypes.TEAM_LEAD,
     subordinates = listOf(
         Employee(
-            name = "Vasya",
+            name = "Polina",
             isEmployed = true,
             dateOfBirth = "2005-05-01",
             position = CharacterTypes.SYSADMIN
         ),
         Employee(
-            name = "Evklid",
+            name = "Asya",
             isEmployed = true,
             dateOfBirth = "2005-09-01",
             position = CharacterTypes.BACKEND_DEV
         ),
         Employee(
-            name = "Antip",
+            name = "Oleg",
             isEmployed = true,
             dateOfBirth = "2005-11-01",
             position = CharacterTypes.QA
@@ -106,20 +106,20 @@ val backEndTeamLead = Employee (
     )
 )
 val PM = Employee (
-    name = "Gendalf",
+    name = "Fedya",
     isEmployed = true,
     dateOfBirth = "1789-01-01",
     position = CharacterTypes.PM,
     subordinates = listOf(frontEndTeamLead, backEndTeamLead)
 )
 val CRM = Employee (
-    name = "Connor",
+    name = "Igor",
     isEmployed = true,
     dateOfBirth = "1995-01-01",
     position = CharacterTypes.CRM
 )
 val CTO = Employee (
-    name = "Bonifaciy",
+    name = "Dasha",
     isEmployed = true,
     dateOfBirth = "2010-01-01",
     position = CharacterTypes.CTO,
